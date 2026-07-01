@@ -1,0 +1,7 @@
+pip install fastapi uvicorn
+pip install langchain langgraph
+pip install pymongo
+pip install chromadb
+pip install pypdf
+pip install sentence-transformers
+pip install python-multipart
